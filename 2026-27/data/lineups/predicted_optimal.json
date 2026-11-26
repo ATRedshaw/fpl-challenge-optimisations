@@ -750,24 +750,24 @@
                     "ID": 40,
                     "Name": "Rogers",
                     "Team": "Chelsea",
-                    "Cost": 8.2,
-                    "Predicted_Points": 7.6,
-                    "Captain": false
+                    "Cost": 8.3,
+                    "Predicted_Points": 17.32,
+                    "Captain": true
                 },
                 {
-                    "ID": 400,
-                    "Name": "Doku",
-                    "Team": "Man City",
-                    "Cost": 7.5,
-                    "Predicted_Points": 19.82,
-                    "Captain": true
+                    "ID": 286,
+                    "Name": "Belloumi",
+                    "Team": "Hull City",
+                    "Cost": 5.2,
+                    "Predicted_Points": 7.85,
+                    "Captain": false
                 },
                 {
                     "ID": 512,
                     "Name": "Kudus",
                     "Team": "Spurs",
                     "Cost": 6.6,
-                    "Predicted_Points": 8.02,
+                    "Predicted_Points": 8.01,
                     "Captain": false
                 }
             ],
@@ -776,8 +776,18 @@
                     "ID": 166,
                     "Name": "N.Jackson",
                     "Team": "Aston Villa",
-                    "Cost": 7.2,
-                    "Predicted_Points": 6.84,
+                    "Cost": 7.3,
+                    "Predicted_Points": 6.5,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 384,
+                    "Name": "Donnarumma",
+                    "Team": "Man City",
+                    "Cost": 5.4,
+                    "Predicted_Points": 3.6,
                     "Captain": false
                 }
             ],
@@ -787,22 +797,12 @@
                     "Name": "Hall",
                     "Team": "Newcastle",
                     "Cost": 5.2,
-                    "Predicted_Points": 5.52,
-                    "Captain": false
-                }
-            ],
-            "Goalkeeper": [
-                {
-                    "ID": 571,
-                    "Name": "Tzolakis",
-                    "Team": "Hull City",
-                    "Cost": 4.7,
-                    "Predicted_Points": 3.83,
+                    "Predicted_Points": 4.56,
                     "Captain": false
                 }
             ]
         },
-        "Total_Cost": 39.4,
-        "Total_Points": 51.63
+        "Total_Cost": 38.0,
+        "Total_Points": 47.84
     }
 }
