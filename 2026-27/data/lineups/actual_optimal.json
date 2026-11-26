@@ -618,5 +618,67 @@
         },
         "Total_Cost": 32.0,
         "Total_Points": 99
+    },
+    "11": {
+        "Players": {
+            "Defender": [
+                {
+                    "ID": 60,
+                    "Name": "Hill",
+                    "Team": "Bournemouth",
+                    "Cost": 5.6,
+                    "Points": 14,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 100,
+                    "Name": "Carvalho",
+                    "Team": "Brentford",
+                    "Cost": 5.0,
+                    "Points": 18,
+                    "Captain": false
+                },
+                {
+                    "ID": 337,
+                    "Name": "Aaronson",
+                    "Team": "Leeds",
+                    "Cost": 5.2,
+                    "Points": 42,
+                    "Captain": true
+                },
+                {
+                    "ID": 377,
+                    "Name": "Munoz",
+                    "Team": "Liverpool",
+                    "Cost": 6.5,
+                    "Points": 18,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 295,
+                    "Name": "McBurnie",
+                    "Team": "Hull City",
+                    "Cost": 5.5,
+                    "Points": 13,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 529,
+                    "Name": "Roefs",
+                    "Team": "Sunderland",
+                    "Cost": 4.8,
+                    "Points": 11,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 32.6,
+        "Total_Points": 116
     }
 }
