@@ -689,7 +689,7 @@
                     "Name": "Delap",
                     "Team": "Nott'm Forest",
                     "Cost": 5.3,
-                    "Predicted_Points": 6.7,
+                    "Predicted_Points": 6.62,
                     "Captain": false
                 }
             ],
@@ -698,8 +698,8 @@
                     "ID": 334,
                     "Name": "Muharemović",
                     "Team": "Leeds",
-                    "Cost": 5.1,
-                    "Predicted_Points": 8.76,
+                    "Cost": 5.2,
+                    "Predicted_Points": 8.8,
                     "Captain": false
                 },
                 {
@@ -707,7 +707,7 @@
                     "Name": "Vuskovic",
                     "Team": "Brighton",
                     "Cost": 5.3,
-                    "Predicted_Points": 8.94,
+                    "Predicted_Points": 8.98,
                     "Captain": false
                 },
                 {
@@ -715,7 +715,7 @@
                     "Name": "Silva",
                     "Team": "Bournemouth",
                     "Cost": 5.1,
-                    "Predicted_Points": 7.82,
+                    "Predicted_Points": 7.86,
                     "Captain": false
                 }
             ],
@@ -724,8 +724,8 @@
                     "ID": 366,
                     "Name": "Wirtz",
                     "Team": "Liverpool",
-                    "Cost": 7.4,
-                    "Predicted_Points": 18.56,
+                    "Cost": 7.5,
+                    "Predicted_Points": 18.6,
                     "Captain": true
                 }
             ],
@@ -740,8 +740,8 @@
                 }
             ]
         },
-        "Total_Cost": 33.0,
-        "Total_Points": 57.9
+        "Total_Cost": 33.2,
+        "Total_Points": 57.98
     },
     "13": {
         "Players": {
