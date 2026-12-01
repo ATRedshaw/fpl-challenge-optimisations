@@ -50,5 +50,13 @@
     "13": {
         "title": "Dribbling: 20",
         "description": "Players earn +1 point for every successful dribble and a one-off +5 points for three or more. One player per club. Unlimited budget."
+    },
+    "14": {
+        "title": "Striker Deal",
+        "description": "Forwards priced at 6.5m or under on 5/12/2026 earn double points. Price changes after this date do not affect qualification for double points. Please use the player list filter to view forwards who qualify. One player per club. Unlimited budget."
+    },
+    "15": {
+        "title": "Value Creators",
+        "description": "Midfielders priced at 6.5m or under on 12/12/2026 earn double points. Price changes after this date do not affect qualification for double points. Please use the player list filter to view midfielders who qualify. One player per club. Unlimited budget."
     }
 }

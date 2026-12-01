@@ -680,5 +680,67 @@
         },
         "Total_Cost": 32.6,
         "Total_Points": 116
+    },
+    "12": {
+        "Players": {
+            "Midfielder": [
+                {
+                    "ID": 53,
+                    "Name": "Manzambi",
+                    "Team": "Aston Villa",
+                    "Cost": 6.2,
+                    "Points": 18,
+                    "Captain": false
+                },
+                {
+                    "ID": 210,
+                    "Name": "Wharton",
+                    "Team": "Crystal Palace",
+                    "Cost": 5.3,
+                    "Points": 20,
+                    "Captain": false
+                },
+                {
+                    "ID": 339,
+                    "Name": "Longstaff",
+                    "Team": "Leeds",
+                    "Cost": 4.8,
+                    "Points": 19,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 170,
+                    "Name": "Emegha",
+                    "Team": "Chelsea",
+                    "Cost": 4.9,
+                    "Points": 48,
+                    "Captain": true
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 449,
+                    "Name": "Hall",
+                    "Team": "Newcastle",
+                    "Cost": 5.2,
+                    "Points": 20,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 496,
+                    "Name": "Kinsky",
+                    "Team": "Spurs",
+                    "Cost": 4.5,
+                    "Points": 12,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 30.9,
+        "Total_Points": 137
     }
 }
