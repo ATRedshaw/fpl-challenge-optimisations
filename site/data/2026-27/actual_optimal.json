@@ -742,5 +742,67 @@
         },
         "Total_Cost": 30.9,
         "Total_Points": 137
+    },
+    "13": {
+        "Players": {
+            "Goalkeeper": [
+                {
+                    "ID": 109,
+                    "Name": "Verbruggen",
+                    "Team": "Brighton",
+                    "Cost": 4.8,
+                    "Points": 10,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 157,
+                    "Name": "Estêvão",
+                    "Team": "Chelsea",
+                    "Cost": 6.3,
+                    "Points": 17,
+                    "Captain": false
+                },
+                {
+                    "ID": 366,
+                    "Name": "Wirtz",
+                    "Team": "Liverpool",
+                    "Cost": 7.7,
+                    "Points": 38,
+                    "Captain": true
+                },
+                {
+                    "ID": 453,
+                    "Name": "Barnes",
+                    "Team": "Newcastle",
+                    "Cost": 6.1,
+                    "Points": 16,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 194,
+                    "Name": "Thomas-Asante",
+                    "Team": "Coventry City",
+                    "Cost": 5.0,
+                    "Points": 13,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 232,
+                    "Name": "O'Brien",
+                    "Team": "Everton",
+                    "Cost": 4.8,
+                    "Points": 10,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 34.7,
+        "Total_Points": 104
     }
 }

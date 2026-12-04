@@ -803,5 +803,72 @@
         "Total_Cost": 33.2,
         "Total_Points": 64
     },
-    "total_players": 678706
+    "13": {
+        "Players": {
+            "Midfielder": [
+                {
+                    "ID": 156,
+                    "Name": "Neto",
+                    "Team": "Chelsea",
+                    "Cost": 6.6,
+                    "Points": 5,
+                    "Captain": false
+                },
+                {
+                    "ID": 237,
+                    "Name": "Ndiaye",
+                    "Team": "Man City",
+                    "Cost": 5.7,
+                    "Points": 14,
+                    "Captain": false
+                },
+                {
+                    "ID": 591,
+                    "Name": "Enciso",
+                    "Team": "Ipswich Town",
+                    "Cost": 5.5,
+                    "Points": 6,
+                    "Captain": true
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 166,
+                    "Name": "N.Jackson",
+                    "Team": "Aston Villa",
+                    "Cost": 7.3,
+                    "Points": 4,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 449,
+                    "Name": "Hall",
+                    "Team": "Newcastle",
+                    "Cost": 5.1,
+                    "Points": 4,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 496,
+                    "Name": "Kinsky",
+                    "Team": "Spurs",
+                    "Cost": 4.5,
+                    "Points": 3,
+                    "Captain": false
+                }
+            ]
+        },
+        "Ranks": {
+            "rank": 69674,
+            "overall_rank": 5922,
+            "percentile_rank": 75
+        },
+        "Total_Cost": 34.7,
+        "Total_Points": 36
+    },
+    "total_players": 683119
 }
