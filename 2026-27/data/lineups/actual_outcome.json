@@ -870,5 +870,72 @@
         "Total_Cost": 34.7,
         "Total_Points": 36
     },
-    "total_players": 683119
+    "14": {
+        "Players": {
+            "Forward": [
+                {
+                    "ID": 194,
+                    "Name": "Thomas-Asante",
+                    "Team": "Coventry City",
+                    "Cost": 5.0,
+                    "Points": 4,
+                    "Captain": false
+                },
+                {
+                    "ID": 249,
+                    "Name": "Barry",
+                    "Team": "Everton",
+                    "Cost": 5.7,
+                    "Points": 16,
+                    "Captain": false
+                },
+                {
+                    "ID": 346,
+                    "Name": "Calvert-Lewin",
+                    "Team": "Leeds",
+                    "Cost": 6.2,
+                    "Points": 52,
+                    "Captain": true
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 449,
+                    "Name": "Hall",
+                    "Team": "Newcastle",
+                    "Cost": 5.1,
+                    "Points": 2,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 480,
+                    "Name": "Gibbs-White",
+                    "Team": "Nott'm Forest",
+                    "Cost": 7.9,
+                    "Points": 3,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 597,
+                    "Name": "Suzuki",
+                    "Team": "Aston Villa",
+                    "Cost": 5.1,
+                    "Points": 1,
+                    "Captain": false
+                }
+            ]
+        },
+        "Ranks": {
+            "rank": 28604,
+            "overall_rank": 5801,
+            "percentile_rank": 35
+        },
+        "Total_Cost": 35.0,
+        "Total_Points": 78
+    },
+    "total_players": 687699
 }

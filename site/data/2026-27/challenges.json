@@ -58,5 +58,21 @@
     "15": {
         "title": "Value Creators",
         "description": "Midfielders priced at 6.5m or under on 12/12/2026 earn double points. Price changes after this date do not affect qualification for double points. Please use the player list filter to view midfielders who qualify. One player per club. Unlimited budget."
+    },
+    "16": {
+        "title": "Winger Wonderland",
+        "description": "Players earn an extra 2 points for a successful open play cross. One player per club. Unlimited budget."
+    },
+    "17": {
+        "title": "Three Wise Picks",
+        "description": "Teams must be set up in 3-1-1 formation with Defenders scoring double points. One player per club. Unlimited budget."
+    },
+    "18": {
+        "title": "Special Delivery",
+        "description": "Players score 6 additional points for every Big Chance Created. One player per club. Unlimited budget."
+    },
+    "19": {
+        "title": "Looking Forward",
+        "description": "Teams must be set up in a 1-1-3 formation with Forwards scoring double points. One player per club. Unlimited budget."
     }
 }

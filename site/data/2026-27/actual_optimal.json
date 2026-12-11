@@ -804,5 +804,67 @@
         },
         "Total_Cost": 34.7,
         "Total_Points": 104
+    },
+    "14": {
+        "Players": {
+            "Midfielder": [
+                {
+                    "ID": 159,
+                    "Name": "Caicedo",
+                    "Team": "Chelsea",
+                    "Cost": 5.3,
+                    "Points": 16,
+                    "Captain": false
+                },
+                {
+                    "ID": 426,
+                    "Name": "B.Fernandes",
+                    "Team": "Man Utd",
+                    "Cost": 11.6,
+                    "Points": 16,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 223,
+                    "Name": "Mateta",
+                    "Team": "Crystal Palace",
+                    "Cost": 6.3,
+                    "Points": 52,
+                    "Captain": true
+                },
+                {
+                    "ID": 346,
+                    "Name": "Calvert-Lewin",
+                    "Team": "Leeds",
+                    "Cost": 6.2,
+                    "Points": 26,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 534,
+                    "Name": "Hume",
+                    "Team": "Sunderland",
+                    "Cost": 4.1,
+                    "Points": 14,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 571,
+                    "Name": "Tzolakis",
+                    "Team": "Hull City",
+                    "Cost": 4.7,
+                    "Points": 11,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 38.2,
+        "Total_Points": 135
     }
 }

@@ -866,5 +866,67 @@
         },
         "Total_Cost": 35.0,
         "Total_Points": 49.25
+    },
+    "15": {
+        "Players": {
+            "Defender": [
+                {
+                    "ID": 4,
+                    "Name": "Gabriel",
+                    "Team": "Arsenal",
+                    "Cost": 8.2,
+                    "Predicted_Points": 4.77,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 82,
+                    "Name": "Kelleher",
+                    "Team": "Brentford",
+                    "Cost": 5.0,
+                    "Predicted_Points": 3.76,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 124,
+                    "Name": "Groß",
+                    "Team": "Brighton",
+                    "Cost": 6.4,
+                    "Predicted_Points": 9.94,
+                    "Captain": false
+                },
+                {
+                    "ID": 211,
+                    "Name": "Yeremy",
+                    "Team": "Crystal Palace",
+                    "Cost": 5.5,
+                    "Predicted_Points": 8.36,
+                    "Captain": false
+                },
+                {
+                    "ID": 453,
+                    "Name": "Barnes",
+                    "Team": "Newcastle",
+                    "Cost": 6.4,
+                    "Predicted_Points": 20.88,
+                    "Captain": true
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 411,
+                    "Name": "Haaland",
+                    "Team": "Man City",
+                    "Cost": 15.8,
+                    "Predicted_Points": 5.6,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 47.3,
+        "Total_Points": 53.31
     }
 }
