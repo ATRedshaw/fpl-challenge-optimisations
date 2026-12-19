@@ -928,5 +928,67 @@
         },
         "Total_Cost": 47.3,
         "Total_Points": 53.31
+    },
+    "16": {
+        "Players": {
+            "Goalkeeper": [
+                {
+                    "ID": 1,
+                    "Name": "Raya",
+                    "Team": "Arsenal",
+                    "Cost": 6.2,
+                    "Predicted_Points": 3.85,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 124,
+                    "Name": "Groß",
+                    "Team": "Brighton",
+                    "Cost": 6.4,
+                    "Predicted_Points": 15.32,
+                    "Captain": true
+                },
+                {
+                    "ID": 368,
+                    "Name": "Szoboszlai",
+                    "Team": "Liverpool",
+                    "Cost": 6.9,
+                    "Predicted_Points": 6.03,
+                    "Captain": false
+                },
+                {
+                    "ID": 480,
+                    "Name": "Gibbs-White",
+                    "Team": "Nott'm Forest",
+                    "Cost": 8.0,
+                    "Predicted_Points": 6.93,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 411,
+                    "Name": "Haaland",
+                    "Team": "Man City",
+                    "Cost": 15.8,
+                    "Predicted_Points": 5.46,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 533,
+                    "Name": "Mukiele",
+                    "Team": "Sunderland",
+                    "Cost": 5.3,
+                    "Predicted_Points": 5.89,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 48.6,
+        "Total_Points": 43.48
     }
 }

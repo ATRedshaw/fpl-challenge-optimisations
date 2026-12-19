@@ -866,5 +866,67 @@
         },
         "Total_Cost": 38.2,
         "Total_Points": 135
+    },
+    "15": {
+        "Players": {
+            "Goalkeeper": [
+                {
+                    "ID": 82,
+                    "Name": "Kelleher",
+                    "Team": "Brentford",
+                    "Cost": 5.0,
+                    "Points": 11,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 166,
+                    "Name": "N.Jackson",
+                    "Team": "Aston Villa",
+                    "Cost": 7.1,
+                    "Points": 20,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 282,
+                    "Name": "Giles",
+                    "Team": "Hull City",
+                    "Cost": 4.0,
+                    "Points": 10,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 457,
+                    "Name": "J.Murphy",
+                    "Team": "Newcastle",
+                    "Cost": 5.9,
+                    "Points": 22,
+                    "Captain": false
+                },
+                {
+                    "ID": 483,
+                    "Name": "Ndoye",
+                    "Team": "Nott'm Forest",
+                    "Cost": 5.4,
+                    "Points": 52,
+                    "Captain": true
+                },
+                {
+                    "ID": 636,
+                    "Name": "Osorio",
+                    "Team": "Crystal Palace",
+                    "Cost": 5.4,
+                    "Points": 22,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 32.8,
+        "Total_Points": 137
     }
 }

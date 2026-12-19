@@ -937,5 +937,72 @@
         "Total_Cost": 35.0,
         "Total_Points": 78
     },
-    "total_players": 687699
+    "15": {
+        "Players": {
+            "Defender": [
+                {
+                    "ID": 4,
+                    "Name": "Gabriel",
+                    "Team": "Arsenal",
+                    "Cost": 8.2,
+                    "Points": 2,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 82,
+                    "Name": "Kelleher",
+                    "Team": "Brentford",
+                    "Cost": 5.0,
+                    "Points": 11,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 124,
+                    "Name": "Groß",
+                    "Team": "Brighton",
+                    "Cost": 6.4,
+                    "Points": 20,
+                    "Captain": false
+                },
+                {
+                    "ID": 211,
+                    "Name": "Yeremy",
+                    "Team": "Crystal Palace",
+                    "Cost": 5.5,
+                    "Points": 6,
+                    "Captain": false
+                },
+                {
+                    "ID": 453,
+                    "Name": "Barnes",
+                    "Team": "Newcastle",
+                    "Cost": 6.4,
+                    "Points": 12,
+                    "Captain": true
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 411,
+                    "Name": "Haaland",
+                    "Team": "Man City",
+                    "Cost": 15.8,
+                    "Points": 6,
+                    "Captain": false
+                }
+            ]
+        },
+        "Ranks": {
+            "rank": 29282,
+            "overall_rank": 5534,
+            "percentile_rank": 30
+        },
+        "Total_Cost": 47.3,
+        "Total_Points": 57
+    },
+    "total_players": 699957
 }
