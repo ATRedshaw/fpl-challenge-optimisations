@@ -928,5 +928,67 @@
         },
         "Total_Cost": 32.8,
         "Total_Points": 137
+    },
+    "16": {
+        "Players": {
+            "Midfielder": [
+                {
+                    "ID": 127,
+                    "Name": "Gomez",
+                    "Team": "Brighton",
+                    "Cost": 5.0,
+                    "Points": 44,
+                    "Captain": true
+                },
+                {
+                    "ID": 426,
+                    "Name": "B.Fernandes",
+                    "Team": "Man Utd",
+                    "Cost": 11.7,
+                    "Points": 17,
+                    "Captain": false
+                },
+                {
+                    "ID": 453,
+                    "Name": "Barnes",
+                    "Team": "Newcastle",
+                    "Cost": 6.5,
+                    "Points": 20,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 411,
+                    "Name": "Haaland",
+                    "Team": "Man City",
+                    "Cost": 15.8,
+                    "Points": 13,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 534,
+                    "Name": "Hume",
+                    "Team": "Sunderland",
+                    "Cost": 4.1,
+                    "Points": 14,
+                    "Captain": false
+                }
+            ],
+            "Goalkeeper": [
+                {
+                    "ID": 597,
+                    "Name": "Suzuki",
+                    "Team": "Aston Villa",
+                    "Cost": 5.1,
+                    "Points": 7,
+                    "Captain": false
+                }
+            ]
+        },
+        "Total_Cost": 48.2,
+        "Total_Points": 115
     }
 }

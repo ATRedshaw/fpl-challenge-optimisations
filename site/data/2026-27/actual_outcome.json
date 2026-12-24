@@ -1004,5 +1004,72 @@
         "Total_Cost": 47.3,
         "Total_Points": 57
     },
-    "total_players": 699957
+    "16": {
+        "Players": {
+            "Goalkeeper": [
+                {
+                    "ID": 1,
+                    "Name": "Raya",
+                    "Team": "Arsenal",
+                    "Cost": 6.2,
+                    "Points": 2,
+                    "Captain": false
+                }
+            ],
+            "Midfielder": [
+                {
+                    "ID": 124,
+                    "Name": "Groß",
+                    "Team": "Brighton",
+                    "Cost": 6.4,
+                    "Points": 16,
+                    "Captain": true
+                },
+                {
+                    "ID": 368,
+                    "Name": "Szoboszlai",
+                    "Team": "Liverpool",
+                    "Cost": 6.9,
+                    "Points": 4,
+                    "Captain": false
+                },
+                {
+                    "ID": 480,
+                    "Name": "Gibbs-White",
+                    "Team": "Nott'm Forest",
+                    "Cost": 8.0,
+                    "Points": 4,
+                    "Captain": false
+                }
+            ],
+            "Forward": [
+                {
+                    "ID": 411,
+                    "Name": "Haaland",
+                    "Team": "Man City",
+                    "Cost": 15.8,
+                    "Points": 13,
+                    "Captain": false
+                }
+            ],
+            "Defender": [
+                {
+                    "ID": 533,
+                    "Name": "Mukiele",
+                    "Team": "Sunderland",
+                    "Cost": 5.3,
+                    "Points": 7,
+                    "Captain": false
+                }
+            ]
+        },
+        "Ranks": {
+            "rank": 66330,
+            "overall_rank": 6202,
+            "percentile_rank": 65
+        },
+        "Total_Cost": 48.6,
+        "Total_Points": 46
+    },
+    "total_players": 706948
 }
