@@ -999,7 +999,7 @@
                     "Name": "Gabriel",
                     "Team": "Arsenal",
                     "Cost": 8.3,
-                    "Predicted_Points": 19.68,
+                    "Predicted_Points": 19.84,
                     "Captain": true
                 },
                 {
@@ -1007,7 +1007,7 @@
                     "Name": "Ajer",
                     "Team": "Brentford",
                     "Cost": 4.7,
-                    "Predicted_Points": 8.72,
+                    "Predicted_Points": 8.74,
                     "Captain": false
                 },
                 {
@@ -1015,7 +1015,7 @@
                     "Name": "Mukiele",
                     "Team": "Sunderland",
                     "Cost": 5.3,
-                    "Predicted_Points": 9.22,
+                    "Predicted_Points": 9.2,
                     "Captain": false
                 }
             ],
@@ -1025,7 +1025,7 @@
                     "Name": "Martinez",
                     "Team": "Chelsea",
                     "Cost": 4.9,
-                    "Predicted_Points": 3.83,
+                    "Predicted_Points": 3.78,
                     "Captain": false
                 }
             ],
@@ -1035,7 +1035,7 @@
                     "Name": "Haaland",
                     "Team": "Man City",
                     "Cost": 15.9,
-                    "Predicted_Points": 5.26,
+                    "Predicted_Points": 5.21,
                     "Captain": false
                 }
             ],
@@ -1045,13 +1045,13 @@
                     "Name": "B.Fernandes",
                     "Team": "Man Utd",
                     "Cost": 11.7,
-                    "Predicted_Points": 4.95,
+                    "Predicted_Points": 4.99,
                     "Captain": false
                 }
             ]
         },
         "Total_Cost": 50.8,
-        "Total_Points": 51.66
+        "Total_Points": 51.76
     },
     "18": {
         "Players": {
